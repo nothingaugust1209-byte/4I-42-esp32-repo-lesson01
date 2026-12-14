@@ -13,7 +13,7 @@ ESP32を使用してLEDの点滅を制御する。
 - Arduino C++
 
 ## 動作確認
-WokwiのプロジェクトURLを記載する。
+https://wokwi.com/projects/483340052144727041
 
 ## 工夫した点
 LEDの点灯時間と消灯時間を変化させた。
